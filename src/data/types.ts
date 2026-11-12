@@ -11,6 +11,7 @@ export type Profile = {
   timezoneLabel: string;
   avatar: string;
   githubLogin: string;
+  availability?: string;
   bio: { lead: string; rest: string };
 };
 

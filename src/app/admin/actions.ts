@@ -75,6 +75,7 @@ const profileShape = {
   timezoneLabel: rules.text("Fuso"),
   avatar: rules.link("Foto"),
   githubLogin: rules.text("Usuário do GitHub"),
+  availability: rules.optionalText(),
   bioLead: rules.text("Primeiro parágrafo"),
   bioRest: rules.optionalText(),
 };
@@ -84,8 +85,12 @@ export async function saveProfile(_state: FormState, formData: FormData): Promis
   const parsed = parseForm(formData, profileShape);
   if (!parsed.ok) return parsed.state;
 
-  const { bioLead, bioRest, ...rest } = parsed.data;
-  const profile: Profile = { ...rest, bio: { lead: bioLead, rest: bioRest } };
+  const { bioLead, bioRest, availability, ...rest } = parsed.data;
+  const profile: Profile = {
+    ...rest,
+    ...(availability ? { availability } : {}),
+    bio: { lead: bioLead, rest: bioRest },
+  };
   await writeData("profile", profile);
   refresh("/admin/profile");
   return { status: "success", message: "Perfil salvo." };

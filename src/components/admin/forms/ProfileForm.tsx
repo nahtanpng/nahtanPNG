@@ -31,6 +31,9 @@ export function ProfileForm({ action, profile }: { action: FormAction; profile: 
             <Field label="Usuário do GitHub" error={errors.githubLogin} hint="Usado no gráfico de contribuições">
               <TextInput name="githubLogin" defaultValue={profile.githubLogin} invalid={!!errors.githubLogin} />
             </Field>
+            <Field label="Disponibilidade" error={errors.availability} hint="Selo ao lado do relógio. Deixe vazio para ocultar">
+              <TextInput name="availability" defaultValue={profile.availability} invalid={!!errors.availability} />
+            </Field>
           </FieldGrid>
           <Field label="About — primeiro parágrafo" error={errors.bioLead}>
             <TextArea name="bioLead" defaultValue={profile.bio.lead} invalid={!!errors.bioLead} />

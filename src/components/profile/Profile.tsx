@@ -2,6 +2,7 @@ import { AsciiBanner } from "@/components/ascii/AsciiBanner";
 import { ClockIcon, MapPinIcon } from "@/components/icons";
 import { profile } from "@/data/profile";
 import { Avatar } from "./Avatar";
+import { AvailabilityBadge } from "./AvailabilityBadge";
 import { LocalClock } from "./LocalClock";
 import { SocialLinks } from "./SocialLinks";
 
@@ -10,7 +11,7 @@ export function Profile() {
     <section aria-label="Profile" className="-mb-10 flex flex-col">
       <div className="flex flex-col">
         <AsciiBanner />
-        <div className="flex flex-col gap-4 px-4">
+        <div className="flex flex-col gap-4">
           <Avatar src={profile.avatar} alt={profile.name} />
           <div className="flex flex-col gap-1.5">
             <h1 className="m-0 text-[28px] leading-[1.15] font-semibold tracking-[-0.02em]">{profile.name}</h1>
@@ -28,6 +29,7 @@ export function Profile() {
               <ClockIcon size={15} />
               <LocalClock suffix={profile.timezoneLabel} />
             </div>
+            {profile.availability && <AvailabilityBadge>{profile.availability}</AvailabilityBadge>}
           </div>
           <SocialLinks />
         </div>

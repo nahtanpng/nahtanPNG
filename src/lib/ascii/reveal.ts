@@ -1,6 +1,6 @@
 import { rng } from "./rng";
 
-const RAMP = ".·:;+=xX$#@";
+export const RAMP = ".·:;+=xX$#@";
 const SWEEP = 0.65;
 
 export function thresholds(length: number, seed: number) {

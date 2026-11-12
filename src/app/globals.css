@@ -18,6 +18,7 @@
   --c3: #5c5c58;
   --c4: #1c1c1b;
   --danger: #b42318;
+  --ok: #15803d;
 }
 
 .dark {
@@ -36,6 +37,7 @@
   --c3: #a5a5a0;
   --c4: #ececea;
   --danger: #f97066;
+  --ok: #4ade80;
 }
 
 @theme inline {
@@ -54,6 +56,7 @@
   --color-c3: var(--c3);
   --color-c4: var(--c4);
   --color-danger: var(--danger);
+  --color-ok: var(--ok);
   --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, monospace;
   --animate-blink: blink 1.1s step-end infinite;
