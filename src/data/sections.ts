@@ -7,5 +7,6 @@ export const sections: Section[] = [
   { id: "education", label: "Education", nav: "Education" },
   { id: "projects", label: "Projects", nav: "Projects" },
   { id: "skills", label: "Skills", nav: "Skills" },
+  { id: "hobbies", label: "Off the code", nav: "Hobbies" },
   { id: "blog", label: "Blog", nav: "Blog" },
 ];

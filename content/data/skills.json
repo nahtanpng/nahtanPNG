@@ -1,20 +1,5 @@
 [
   {
-    "category": "frontend",
-    "skills": [
-      "TypeScript",
-      "JavaScript",
-      "React",
-      "Next.js",
-      "React Native",
-      "Tailwind CSS",
-      "Bootstrap",
-      "HTML",
-      "CSS",
-      "jQuery"
-    ]
-  },
-  {
     "category": "backend",
     "skills": [
       "Node.js",
@@ -31,6 +16,35 @@
     ]
   },
   {
+    "category": "cloud & infra",
+    "skills": [
+      "GCP",
+      "Cloud Run",
+      "Cloud Build",
+      "Artifact Registry",
+      "AWS Lambda",
+      "API Gateway",
+      "ECS",
+      "EC2",
+      "S3",
+      "RDS",
+      "DynamoDB",
+      "SQS",
+      "Terraform",
+      "Docker",
+      "GitHub Actions"
+    ]
+  },
+  {
+    "category": "applied ai",
+    "skills": [
+      "LLMs",
+      "AI Agents",
+      "RAG",
+      "Claude Code"
+    ]
+  },
+  {
     "category": "database",
     "skills": [
       "PostgreSQL",
@@ -41,13 +55,25 @@
     ]
   },
   {
-    "category": "devops",
+    "category": "frontend",
     "skills": [
-      "GitHub Actions",
-      "Docker",
-      "AWS",
-      "GCP",
-      "Terraform"
+      "TypeScript",
+      "JavaScript",
+      "React",
+      "Next.js",
+      "React Native",
+      "Tailwind CSS",
+      "Bootstrap",
+      "HTML",
+      "CSS",
+      "jQuery"
+    ]
+  },
+  {
+    "category": "observability",
+    "skills": [
+      "Cloud Logging",
+      "Cloud Monitoring"
     ]
   }
 ]

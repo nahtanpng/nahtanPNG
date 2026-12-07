@@ -1,4 +1,4 @@
-import { SOCIAL_ICONS, type Education, type Experience, type Project, type SkillGroup, type Social } from "@/data/types";
+import { SOCIAL_ICONS, type Education, type Experience, type Hobby, type Project, type SkillGroup, type Social } from "@/data/types";
 import type { DataFile } from "./files";
 import { rules, type Rule } from "./form";
 
@@ -69,6 +69,19 @@ export const resources = {
       repo: rules.optionalRepo(),
     },
     summary: (item) => ({ title: item.name, subtitle: item.status }),
+  }),
+  hobbies: defineResource<Hobby>({
+    file: "hobbies",
+    title: "Hobbies",
+    singular: "hobby",
+    description: "Seção Off the code.",
+    shape: {
+      name: rules.text("Nome"),
+      description: rules.text("Descrição"),
+      href: rules.optionalLink(),
+      linkLabel: rules.optionalText(),
+    },
+    summary: (item) => ({ title: item.name, subtitle: item.href }),
   }),
   skills: defineResource<SkillGroup>({
     file: "skills",

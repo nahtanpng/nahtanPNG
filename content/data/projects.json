@@ -14,6 +14,20 @@
     "repo": "pier-dock/pier-dock"
   },
   {
+    "name": "fluxo",
+    "status": "in progress",
+    "description": "Personal finance app: say or type what you spent and an assistant logs it for you. Mobile app for iOS and Android, plus a web dashboard.",
+    "stack": [
+      "typescript",
+      "react native",
+      "nestjs",
+      "postgresql",
+      "react"
+    ],
+    "cover": "chart",
+    "href": "https://fluxo-two-ruddy.vercel.app/"
+  },
+  {
     "name": "pokedex-cli",
     "status": "on npm",
     "description": "Terminal Pokédex for quick mid-run lookups: weaknesses, evolution, where to find it and the sprite, all for the game you're actually playing.",

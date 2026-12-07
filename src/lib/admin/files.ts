@@ -2,7 +2,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { assertDev } from "./env";
 
-export type DataFile = "profile" | "socials" | "experience" | "education" | "projects" | "skills";
+export type DataFile = "profile" | "socials" | "experience" | "education" | "projects" | "skills" | "hobbies";
 
 const DATA_DIR = path.join(process.cwd(), "content", "data");
 

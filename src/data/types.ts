@@ -53,6 +53,13 @@ export type Project = {
   repo?: string;
 };
 
+export type Hobby = {
+  name: string;
+  description: string;
+  href?: string;
+  linkLabel?: string;
+};
+
 export type SkillGroup = {
   category: string;
   skills: string[];

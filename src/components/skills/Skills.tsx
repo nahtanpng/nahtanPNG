@@ -8,7 +8,7 @@ export function Skills() {
   return (
     <Section id="skills">
       <SectionHeader eyebrow="skills" title="Skills" />
-      <div className="flex flex-col gap-5.5">
+      <div className="flex flex-col divide-y divide-line border-y border-line *:py-4">
         {skills.map((group) => (
           <TimelineRow
             key={group.category}
