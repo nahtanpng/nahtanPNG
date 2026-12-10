@@ -8,6 +8,7 @@
 [<a href="mailto:nathan.ferreiira.dev@gmail.com">e-mail</a>]
 [<a href="https://www.linkedin.com/in/nathanferreiradev">linkedin</a>]
 [<a href="https://discord.com/users/457725135940616202">discord</a>]
+[<a href="https://www.credly.com/users/nathan-ferreira-dev">credly</a>]
 
 <div align="left">
 
